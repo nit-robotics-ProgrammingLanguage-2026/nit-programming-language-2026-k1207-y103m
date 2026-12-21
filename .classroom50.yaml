@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k1207"
+secret: "nmm2dsr0"
+owner:
+  username: "y103m"
+  id: 334790069
+  accepted_at: "2026-12-21T02:02:14Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task1207-ai_vs_human_hash_delete"
+  branch: "main"
